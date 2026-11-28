@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yönetim Paneli</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+<section class="adm-login" id="login" hidden>
+  <form class="card-frame adm-login-box" id="loginForm">
+    <div class="logo" data-brand-name></div>
+    <div class="eyebrow gold">YÖNETİM PANELİ</div>
+    <div class="field"><label for="pw">ŞİFRE</label><input id="pw" type="password" autocomplete="current-password" required></div>
+    <p class="adm-err" id="loginErr" hidden>Şifre hatalı.</p>
+    <button class="btn block">GİRİŞ YAP</button>
+    <p class="adm-hint">Sunum modu · şifre: <b>karnavale</b></p>
+  </form>
+</section>
+
+<div class="adm" id="app" hidden>
+  <aside class="adm-side">
+    <div class="logo light" data-brand-name></div>
+    <div class="adm-side-sub">yönetim paneli</div>
+    <nav class="adm-nav" id="nav"></nav>
+    <div class="adm-side-foot">
+      <a href="./" class="adm-ext">Web sitesine git ↗</a>
+      <button class="adm-ext" id="resetBtn">Demo verisini sıfırla</button>
+      <button class="adm-ext" id="logoutBtn">Çıkış yap</button>
+    </div>
+  </aside>
+  <main class="adm-main">
+    <header class="adm-head">
+      <h1 class="h2 sm" id="title"></h1>
+      <span class="tag-outline">SUNUM MODU</span>
+    </header>
+    <div id="view"></div>
+  </main>
+</div>
+
+<div class="toast" id="toast" hidden role="status"></div>
+
+<script src="config.js"></script>
+<script src="api.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>

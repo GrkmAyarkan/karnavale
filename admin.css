@@ -1,0 +1,84 @@
+/* Yönetim paneli. Renk ve yazı tipleri style.css'ten (config.js) gelir. */
+.adm-login{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:16px}
+.adm-login-box{width:100%;max-width:380px;display:grid;gap:14px;text-align:center}
+.adm-login-box .logo{margin:0}
+.adm-login-box .field{text-align:left}
+.adm-err{color:#A33;margin:0;font-weight:600}
+.adm-hint{color:var(--muted);font-size:14px;margin:12px 0}
+
+.adm{display:grid;grid-template-columns:230px minmax(0,1fr);min-height:100vh}
+.adm-side{background:var(--primary);color:var(--bg);padding:26px 18px;display:flex;flex-direction:column;gap:4px;position:sticky;top:0;height:100vh}
+.adm-side .logo{margin:0}
+.adm-side-sub{font:italic 500 18px var(--f-serif);color:var(--accent);margin-bottom:22px}
+.adm-nav{display:flex;flex-direction:column;gap:4px}
+.adm-nav button{background:none;border:0;text-align:left;padding:11px 14px;border-radius:12px;color:var(--bg);font:600 15px var(--f-sans)}
+.adm-nav button:hover{background:color-mix(in srgb,var(--bg) 10%,transparent)}
+.adm-nav button.on{background:var(--accent);color:var(--text)}
+.adm-side-foot{margin-top:auto;display:grid;gap:6px}
+.adm-ext{background:none;border:0;padding:6px 14px;text-align:left;color:color-mix(in srgb,var(--bg) 75%,transparent);font:500 13.5px var(--f-sans);text-decoration:none}
+.adm-ext:hover{color:var(--bg)}
+.adm-main{padding:28px 32px 60px;min-width:0}
+.adm-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:18px}
+
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-bottom:18px}
+.kpi{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.kpi-k{font:700 11px var(--f-sans);letter-spacing:.12em;color:var(--muted);text-transform:uppercase}
+.kpi-v{font:900 34px var(--f-display);color:var(--primary);margin-top:4px}
+.adm-grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:20px;min-width:0}
+.panel+.panel{margin-top:0}
+.adm-grid2>div>.panel+.panel{margin-top:12px}
+.rows{list-style:none;margin:0 0 12px;padding:0}
+.rows li{display:flex;gap:10px;align-items:center;padding:9px 0;border-bottom:1px solid color-mix(in srgb,var(--accent) 30%,transparent);flex-wrap:wrap}
+.rows li span:not(.pill){color:var(--muted);font-size:14px}
+.rows .r{margin-left:auto;display:flex;gap:8px;align-items:center;color:var(--text)!important}
+button.link{background:none;border:0;border-bottom:1px solid var(--accent);padding:0}
+
+.chips{margin:4px 0 14px}
+.chip{cursor:pointer}
+.tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.tbl{width:100%;border-collapse:collapse;font-size:14px;background:var(--surface);border-radius:14px}
+.tbl th{text-align:left;font:700 11px var(--f-sans);letter-spacing:.1em;color:var(--muted);text-transform:uppercase;padding:10px 12px;border-bottom:1px solid var(--accent);white-space:nowrap}
+.tbl td{padding:10px 12px;border-bottom:1px solid color-mix(in srgb,var(--accent) 25%,transparent);vertical-align:top}
+.tbl small{color:var(--muted)}
+.tbl tr.grp td{font:800 14px var(--f-display);letter-spacing:.12em;color:var(--primary);text-transform:uppercase;padding-top:16px}
+.tbl select,.field select{padding:8px 10px;border-radius:10px;border:1px solid color-mix(in srgb,var(--primary) 30%,transparent);background:var(--bg);font:500 14px var(--f-sans);color:var(--text)}
+.field select{width:100%;padding:12px 14px}
+.acts{display:flex;gap:6px;flex-wrap:wrap}
+.acts .chip{padding:6px 12px;font-size:12.5px}
+.adm-price{width:90px;padding:7px 9px;border-radius:10px;border:1px solid color-mix(in srgb,var(--primary) 30%,transparent);background:var(--bg);font:600 14px var(--f-sans)}
+.adm-search{max-width:360px;margin-bottom:14px}
+.stamps{color:var(--accent);letter-spacing:2px;white-space:nowrap}
+
+.pill{display:inline-block;padding:3px 10px;border-radius:20px;font:700 11px var(--f-sans);letter-spacing:.04em;background:var(--surface2);color:var(--muted);white-space:nowrap}
+.p-yeni,.p-alındı{background:#F3D9A8;color:#6B4210}
+.p-hazırlanıyor{background:#E8D2C0;color:var(--primary)}
+.p-kargoda,.p-hazır{background:#D6E4D3;color:#2F5130}
+.p-teslim-edildi,.p-active{background:#CFE0CF;color:#24502A}
+.p-paused{background:#EEE0B8;color:#6B5310}
+.p-iptal,.p-cancelled{background:#ECCFCB;color:#8A2420}
+
+.kanban{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:14px}
+.kcol{background:var(--surface2);border-radius:18px;padding:14px;min-height:200px}
+.cnt{font-family:var(--f-sans);background:var(--primary);color:var(--bg);border-radius:20px;padding:1px 9px;font-size:13px;margin-left:4px}
+.kcard{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:12px;margin-bottom:10px}
+.kcard-h{display:flex;justify-content:space-between;font-size:15px}
+.kcard-h span,.kcard-who{color:var(--muted);font-size:13px}
+.kcard-items{margin:8px 0 10px;font-size:14px}
+.btn.sm{padding:9px 16px;font-size:14px}
+.camp{margin-bottom:12px}
+.camp p{margin:0 0 12px;color:var(--muted)}
+.camp.off{opacity:.6}
+
+@media (max-width:900px){
+  .adm{grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr}
+  .adm-side{position:sticky;height:auto;padding:12px 16px;z-index:20;flex-direction:row;flex-wrap:wrap;align-items:center;gap:6px 14px}
+  .adm-side-sub{display:none}
+  .adm-nav{flex-direction:row;overflow-x:auto;order:3;width:100%;scrollbar-width:none}
+  .adm-nav button{white-space:nowrap;padding:8px 12px;font-size:14px}
+  .adm-side-foot{margin:0 0 0 auto;display:flex;gap:0}
+  .adm-side-foot .adm-ext{padding:4px 6px;font-size:12px}
+  .adm-main{padding:18px 16px 50px}
+  .adm-grid2,.kanban{grid-template-columns:1fr}
+}
+@media (max-width:520px){.adm-side-foot #resetBtn{display:none}}

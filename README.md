@@ -14,6 +14,13 @@ Web'deki her şeye ek olarak take-away sipariş, sadakat kartı, kampanyalar ve 
 
 > Kurulumda Android "bilinmeyen kaynak" uyarısı verebilir. Uygulama mağaza dışından geldiği için bu normaldir; izin verip devam edin.
 
+## 🛠️ Yönetim paneli
+**[grkmayarkan.github.io/karnavale/admin.html](https://grkmayarkan.github.io/karnavale/admin.html)** · şifre: **karnavale**
+
+İşletme sahibinin ekranı: özet (ciro, açık sipariş, abonelik geliri), kargo siparişleri ve durumları, take-away barista ekranı, abonelikler (duraklat/iptal), müşteriler ve sadakat damgaları, ürün fiyatı/stok, kampanyalar.
+
+> Panel örnek verilerle gelir. Aynı tarayıcıda web sitesinden verilen demo siparişler ve açılan abonelikler de panele düşer.
+
 ## Sunum notları
 - Üyelikte SMS kodu: **123456**
 - Gerçek ödeme alınmaz; ödeme adımları örnek amaçlıdır.
